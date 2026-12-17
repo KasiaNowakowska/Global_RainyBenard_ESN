@@ -164,5 +164,9 @@ warmup history before it.
 
 ## Data availability
 
-Large simulation outputs and NumPy arrays are kept outside the code
-repository.
+The preprocessed global volume-averaged NumPy arrays for moisture (`q`),
+kinetic energy (`KE`), and simulation time (`total_time`) used for the ESN
+experiments are archived on Zenodo: https://zenodo.org/records/25326451
+
+Raw Dedalus simulation outputs, trained network weights, and model
+prediction/solution files are not included in the repository or archive.
